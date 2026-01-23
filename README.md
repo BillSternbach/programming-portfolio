@@ -44,6 +44,7 @@ wheeldb/
 |--database/
 |--web/
 `--tests/
+```
 
 ## Skills & Tools
 - Languages: Python, Java, C/C++, HTML/CSS, JavaScript
