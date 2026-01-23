@@ -26,4 +26,4 @@ I like writing practical applications using problem solving and clean code pract
 
 ## Lessons Learned
 - Practiced SSH-based Git Workflows for portfolio management
-- Learned cleaned staging, commit, and push practices for incremental development
+- Learned clean staging, commit, and push practices for incremental development
