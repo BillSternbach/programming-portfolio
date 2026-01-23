@@ -23,3 +23,7 @@ I like writing practical applications using problem solving and clean code pract
 ## Contact
 - GitHub: [BillSternbach](https://github.com/BillSternbach)
 - Email: wsternbach@gmail.com
+
+## Lessons Learned
+- Practiced SSH-based Git Workflows for portfolio management
+- Learned cleaned staging, commit, and push practices for incremental development
