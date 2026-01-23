@@ -9,10 +9,11 @@ Welcome! This portfolio shows my software development projects.
 I like writing practical applications using problem solving and clean code practices.
 
 ## Featured Projects
-
-### [Auto Care](https://github.com/BillSternbach/auto-care)
-**Purpose:** Track vehicle maintenance and service records  
-**Tech:** Python, SQLite, WSL Ubuntu, GitHub (SSH workflow)
+| Project | Purpose | Tech Stack | Link |
+|---------|---------|------------|------|
+| Auto Care | Track vehicle maintenance and service records | Python, SQLite, WSL Ubuntu, GitHub (SSH Workflow) | [Repo](https://github.com/BillSternbach/auto-care) |
+| Roacom | Split images anf video across old Android devices for art installations | Android, Kotlin/Java, image/video processing, networking | Link to be |
+| WheelDB | Track Hot Wheels and other car collections with series, colorways, and showcase profiles | Java, JDBC, Spring Boot, Python + Flask | Link to be |
 
 ## Skills & Tools
 - Languages: Python, Java, C/C++, HTML/CSS, JavaScript
