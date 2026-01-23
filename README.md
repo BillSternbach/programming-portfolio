@@ -1,5 +1,9 @@
 # William Sternbach - Programming Portfolio
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![GitHub](https://img.shields.io/badge/GitHub-SSH-green)
+![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
+
 ## Overview
 Welcome! This portfolio shows my software development projects.
 I like writing practical applications using problem solving and clean code practices.
