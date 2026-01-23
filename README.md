@@ -20,30 +20,30 @@ I like writing practical applications using problem solving and clean code pract
 ### Auto Care Planned Structure
 ```
 auto-care/
-|--README.md
-|--main.py
-|--database/
-|--assets/
-`--tests/
+├──README.md
+├──main.py
+├──database/
+├──assets/
+└──tests/
 ```
 ### Roacom Planned Structure
 ```
 roacom/
-|--README.md
-|--main.kt
-|--assets/
-|--lib/
-`--tests/
+├──README.md
+├──main.kt
+├──assets/
+├──lib/
+└──tests/
 ```
 
 ### WheelDB Planned Structure
 ```
 wheeldb/
-|--README.md
-|--main.java
-|--database/
-|--web/
-`--tests/
+├──README.md
+├──main.java
+├──database/
+├──web/
+└──tests/
 ```
 
 ## Skills & Tools
