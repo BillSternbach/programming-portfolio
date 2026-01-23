@@ -11,8 +11,8 @@ I like writing practical applications using problem solving and clean code pract
 ## Featured Projects
 
 ### [Auto Care](https://github.com/BillSternbach/auto-care)
-**Purpose:** Track vehicle maintenance and service records
-**Tech** Python, SQLite, WSL Ubuntu, GitHub SSH workflow
+**Purpose:** Track vehicle maintenance and service records  
+**Tech:** Python, SQLite, WSL Ubuntu, GitHub (SSH workflow)
 
 ## Skills & Tools
 - Languages: Python, Java, C/C++, HTML/CSS, JavaScript
