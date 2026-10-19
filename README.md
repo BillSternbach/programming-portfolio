@@ -54,7 +54,3 @@ wheeldb/
 ## Contact
 - GitHub: [BillSternbach](https://github.com/BillSternbach)
 - Email: wsternbach@gmail.com
-
-## Lessons Learned
-- Practiced SSH-based Git Workflows for portfolio management
-- Learned clean staging, commit, and push practices for incremental development
